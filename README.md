@@ -7,6 +7,7 @@ Hey hangvt7!
 Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
 
 Remember, it's self-paced so feel free to take a break! ☕️
+Hangvt7 editted this file for testing new branch and create new pull request
 
 [![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/hangvt7/skills-communicate-using-markdown/issues/1)
 
